@@ -1,0 +1,317 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Shahzaib — Web Designer | UI/UX Designer</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "error": "#ba1a1a",
+            "surface-dim": "#dadada",
+            "outline": "#75777d",
+            "surface-tint": "#525f75",
+            "primary-fixed-dim": "#bac7e1",
+            "surface-container-high": "#e8e8e8",
+            "surface-container": "#eeeeee",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#44474c",
+            "on-tertiary": "#ffffff",
+            "tertiary-container": "#001e2c",
+            "on-error": "#ffffff",
+            "surface": "#f9f9f9",
+            "surface-container-lowest": "#ffffff",
+            "inverse-on-surface": "#f0f1f1",
+            "surface-container-low": "#f3f3f4",
+            "on-surface": "#1a1c1c",
+            "surface-container-highest": "#e2e2e2",
+            "secondary-fixed": "#dbe1ff",
+            "on-error-container": "#93000a",
+            "primary": "#000000",
+            "on-background": "#1a1c1c",
+            "on-tertiary-fixed-variant": "#004c69",
+            "on-secondary-fixed-variant": "#003ea8",
+            "secondary": "#0051d5",
+            "surface-variant": "#e2e2e2",
+            "surface-bright": "#f9f9f9",
+            "primary-fixed": "#d6e3fe",
+            "on-tertiary-fixed": "#001e2c",
+            "secondary-container": "#316bf3",
+            "tertiary-fixed": "#c4e7ff",
+            "inverse-surface": "#2f3131",
+            "primary-container": "#0e1c2f",
+            "inverse-primary": "#bac7e1",
+            "outline-variant": "#c5c6cd",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#008ebf",
+            "on-primary-container": "#77849c",
+            "secondary-fixed-dim": "#b4c5ff",
+            "on-primary-fixed": "#0e1c2f",
+            "error-container": "#ffdad6",
+            "background": "#f9f9f9",
+            "on-primary-fixed-variant": "#3a475c",
+            "on-secondary-container": "#fefcff",
+            "tertiary-fixed-dim": "#7bd0ff",
+            "tertiary": "#000000",
+            "on-secondary-fixed": "#00174b"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "0.875rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "1.75rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem"
+          },
+          "fontFamily": {
+            "label-md": ["Inter"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "body-sm": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "title-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "label-md": ["9.5px", { "lineHeight": "13px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "30px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-sm": ["9.5px", { "lineHeight": "14px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+            "headline-lg": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["8.5px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "body-md": ["10.5px", { "lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "title-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+      vertical-align: middle;
+    }
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+      body {
+        background-color: #ffffff !important;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="w-full bg-surface border-b border-outline-variant print:hidden sticky top-0 z-30">
+<div class="flex justify-between items-center w-full px-margin max-w-7xl mx-auto h-14">
+<div class="flex items-center gap-space-sm">
+<span class="font-title-md text-title-md font-bold tracking-tight text-on-surface">Resume</span>
+</div>
+<button class="inline-flex items-center gap-space-xs bg-secondary text-on-secondary font-label-md text-label-md px-space-md py-space-sm rounded-lg hover:bg-secondary-container active:scale-95 transition-all duration-150 cursor-pointer" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+<span>Download PDF</span>
+</button>
+</div>
+</header>
+<!-- Centered A4 Canvas Wrapper -->
+<main class="flex-1 flex justify-center items-start py-space-xl px-space-sm md:px-margin print:p-0 print:block">
+<!-- A4 Paper Sheet (210mm x 297mm / 794px x 1123px) -->
+<article class="w-full max-w-[794px] md:min-h-[1123px] bg-surface-container-lowest shadow-lg print:shadow-none print:w-[210mm] print:min-h-[297mm] grid grid-cols-1 md:grid-cols-12 overflow-hidden">
+<!-- LEFT SIDEBAR (33.3% / 4 cols) -->
+<aside class="md:col-span-4 bg-primary-container text-on-primary p-margin flex flex-col gap-space-lg">
+<!-- Profile Photo -->
+<div class="flex flex-col items-center pt-space-sm pb-space-xs">
+<div class="w-28 h-28 rounded-full p-1 border-2 border-tertiary-fixed-dim bg-tertiary-container overflow-hidden">
+<img alt="Shahzaib" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT63EcnHg3UI5ns-YtncD1X1orhzt1Totk1F8dX5dR_2wFZK8RSZLwNH-SbII56zxSHIdEpX38vWJ39qZVbYeW8IsMGE0f568ZxMGZaP0Vffg-uDdUR-9lID1c3cvCIwdvUrSprYBR4nef6rd21xPbs-AuZPEdTTLC94fJ3bGa5m626Y-tmmXHDUpkm5W_Vh24RsOD50RF2WohgjNwwQduHWwXj5zvFk8wWtDsQoztZnnvZgDMsM6Ldg">
+</div>
+</div>
+<!-- Contact Information -->
+<section class="flex flex-col gap-space-sm">
+<h2 class="font-headline-sm text-headline-sm uppercase text-tertiary-fixed-dim pb-space-xs border-b border-on-tertiary-container/30">
+            Contact
+          </h2>
+<ul class="flex flex-col gap-space-sm pt-space-xs">
+<li class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed-dim shrink-0">mail</span>
+<a class="font-body-sm text-body-sm text-on-primary hover:underline break-all" href="mailto:your.email@example.com">[your.email@example.com]</a>
+</li>
+<li class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed-dim shrink-0">call</span>
+<span class="font-body-sm text-body-sm text-on-primary">[+92 XXX XXXXXXX]</span>
+</li>
+<li class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed-dim shrink-0">location_on</span>
+<span class="font-body-sm text-body-sm text-on-primary">[City, Country]</span>
+</li>
+<li class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed-dim shrink-0">language</span>
+<a class="font-body-sm text-body-sm text-on-primary hover:underline break-all" href="#">[portfolio-link.com]</a>
+</li>
+</ul>
+</section>
+<!-- Education -->
+<section class="flex flex-col gap-space-sm">
+<h2 class="font-headline-sm text-headline-sm uppercase text-tertiary-fixed-dim pb-space-xs border-b border-on-tertiary-container/30">
+            Education
+          </h2>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<h3 class="font-title-md text-title-md text-on-primary">Intermediate Passed</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim">[Institution Name]</p>
+<p class="font-label-sm text-label-sm text-tertiary-fixed-dim">[Year]</p>
+</div>
+</section>
+<!-- Professional Skills -->
+<section class="flex flex-col gap-space-md">
+<h2 class="font-headline-sm text-headline-sm uppercase text-tertiary-fixed-dim pb-space-xs border-b border-on-tertiary-container/30">
+            Skills
+          </h2>
+<!-- Web Design Skills -->
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-label-sm text-label-sm uppercase text-primary-fixed-dim">Web Design</h3>
+<div class="flex flex-wrap gap-space-xs pt-space-xs">
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-lg bg-on-tertiary-container/15 border border-tertiary-fixed-dim/35 font-label-md text-label-md text-on-primary">HTML</span>
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-lg bg-on-tertiary-container/15 border border-tertiary-fixed-dim/35 font-label-md text-label-md text-on-primary">CSS</span>
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-lg bg-on-tertiary-container/15 border border-tertiary-fixed-dim/35 font-label-md text-label-md text-on-primary">JavaScript</span>
+</div>
+</div>
+<!-- UI/UX Design -->
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-label-sm text-label-sm uppercase text-primary-fixed-dim">UI/UX Design</h3>
+<div class="flex flex-wrap gap-space-xs pt-space-xs">
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-lg bg-on-tertiary-container/15 border border-tertiary-fixed-dim/35 font-label-md text-label-md text-on-primary">User Interface</span>
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-lg bg-on-tertiary-container/15 border border-tertiary-fixed-dim/35 font-label-md text-label-md text-on-primary">User Experience</span>
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-lg bg-on-tertiary-container/15 border border-tertiary-fixed-dim/35 font-label-md text-label-md text-on-primary">Wireframing</span>
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-lg bg-on-tertiary-container/15 border border-tertiary-fixed-dim/35 font-label-md text-label-md text-on-primary">Prototyping</span>
+</div>
+</div>
+<!-- Tools -->
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-label-sm text-label-sm uppercase text-primary-fixed-dim">Tools</h3>
+<div class="flex flex-wrap gap-space-xs pt-space-xs">
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-lg bg-on-tertiary-container/15 border border-tertiary-fixed-dim/35 font-label-md text-label-md text-on-primary">Figma</span>
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-lg bg-on-tertiary-container/15 border border-tertiary-fixed-dim/35 font-label-md text-label-md text-on-primary">Adobe XD</span>
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-lg bg-on-tertiary-container/15 border border-tertiary-fixed-dim/35 font-label-md text-label-md text-on-primary">VS Code</span>
+</div>
+</div>
+</section>
+</aside>
+<!-- RIGHT MAIN COLUMN (66.7% / 8 cols) -->
+<div class="md:col-span-8 bg-surface-container-lowest p-margin md:p-space-xl flex flex-col gap-space-lg">
+<!-- Header -->
+<header class="flex flex-col gap-space-xs pb-space-md border-b border-outline-variant">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary-container tracking-tight">
+            Shahzaib
+          </h1>
+<p class="font-title-md text-title-md text-secondary">
+            Web Designer | UI/UX Designer
+          </p>
+</header>
+<!-- Professional Profile -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm uppercase text-primary-container">
+              Professional Profile
+            </h2>
+<div class="w-6 h-0.5 bg-secondary"></div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Detail-oriented Intermediate graduate and Web Designer with a strong foundation in responsive front-end design and visual hierarchy. Driven by a clear career goal to grow into a professional UI/UX and Web Designer, focused on crafting clean, intuitive, and user-centered digital experiences that balance aesthetic precision with practical usability.
+          </p>
+</section>
+<!-- Work Experience -->
+<section class="flex flex-col gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm uppercase text-primary-container">
+              Work Experience
+            </h2>
+<div class="w-6 h-0.5 bg-secondary"></div>
+</div>
+<article class="flex flex-col gap-space-xs">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-space-xs">
+<div>
+<h3 class="font-title-md text-title-md text-primary-container">Web Designer</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">[Company / Studio Name]</p>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant sm:text-right shrink-0">[Start Date – End Date]</span>
+</div>
+<ul class="flex flex-col gap-space-xs pt-space-xs pl-space-md list-disc marker:text-secondary">
+<li class="font-body-md text-body-md text-on-surface-variant">
+                [Designed and built responsive web layouts using HTML, CSS, and JavaScript to ensure consistent cross-device usability.]
+              </li>
+<li class="font-body-md text-body-md text-on-surface-variant">
+                [Created wireframes, interactive prototypes, and high-fidelity UI mockups in Figma and Adobe XD.]
+              </li>
+<li class="font-body-md text-body-md text-on-surface-variant">
+                [Collaborated on visual refinement, typography hierarchy, and user-centered interface improvements.]
+              </li>
+</ul>
+</article>
+</section>
+<!-- Projects & Portfolio -->
+<section class="flex flex-col gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm uppercase text-primary-container">
+              Projects &amp; Portfolio
+            </h2>
+<div class="w-6 h-0.5 bg-secondary"></div>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Project 1 -->
+<article class="p-space-md rounded-lg border border-outline-variant bg-surface">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-space-xs">
+<h3 class="font-title-md text-title-md text-primary-container">[Project Title 1]</h3>
+<span class="font-label-md text-label-md text-secondary">[Role / Tools Used: Figma, HTML, CSS, JS]</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant pt-space-xs">
+                [Brief 1-line description &amp; outcome highlighting user-centered layout, responsive structure, and clean visual execution.]
+              </p>
+</article>
+<!-- Project 2 -->
+<article class="p-space-md rounded-lg border border-outline-variant bg-surface">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-space-xs">
+<h3 class="font-title-md text-title-md text-primary-container">[Project Title 2]</h3>
+<span class="font-label-md text-label-md text-secondary">[Role / Tools Used: Figma, Adobe XD]</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant pt-space-xs">
+                [Brief 1-line description &amp; outcome focusing on wireframing, prototyping, and intuitive navigation flow.]
+              </p>
+</article>
+<!-- Project 3 -->
+<article class="p-space-md rounded-lg border border-outline-variant bg-surface">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-space-xs">
+<h3 class="font-title-md text-title-md text-primary-container">[Project Title 3]</h3>
+<span class="font-label-md text-label-md text-secondary">[Role / Tools Used: HTML, CSS, JavaScript, VS Code]</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant pt-space-xs">
+                [Brief 1-line description &amp; outcome demonstrating clean front-end implementation and attention to detail.]
+              </p>
+</article>
+</div>
+</section>
+</div>
+</article>
+</main>
+
+
+</body></html>
